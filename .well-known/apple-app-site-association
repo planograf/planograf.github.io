@@ -1,1 +1,11 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["T2S8B6NJ5P.app.aleksei.scheduler"],
+        "components": [{ "/": "/vk_id_redirect" }]
+      }
+    ]
+  }
+}
 
